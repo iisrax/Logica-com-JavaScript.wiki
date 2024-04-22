@@ -17,3 +17,7 @@ Existem três principais estruturas de controle:
 - **Decisão:** Usando estruturas como *__if-else__*, o programa toma decisões com base em condições;
 
 - **Repetição:** Com laços como *__for e while__*, é possível repetir instruções enquanto uma condição é verdadeira.
+
+-----------
+> - ###### A lógica de programação é crucial para desenvolver soluções eficientes e corretas. Com ela, desenvolvedores podem criar programas que funcionem de maneira previsível e consistente, respondendo às necessidades do usuário ou do sistema.
+> - ###### Na próxima página veremos alguns exemplos práticos dos conceitos abordados.
