@@ -1,2 +1,0 @@
->A lógica de programação é crucial para desenvolver soluções eficientes e corretas. Com ela, desenvolvedores podem criar programas que funcionem de maneira previsível e consistente, respondendo às necessidades do usuário ou do sistema.
-> - Na próxima página veremos alguns exemplos práticos dos conceitos abordados.
