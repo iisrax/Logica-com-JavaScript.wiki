@@ -1,11 +1,11 @@
 # Bem vindo(a) a wiki: Lógica de Programação com JavaScript
 
 ## Livro 1 📖
-> ### Conceito de lógica de programação
+ ### Conceito de lógica de programação
 
 Lógica de programação é o conjunto de princípios, métodos e práticas que guiam a criação de algoritmos e soluções para problemas computacionais. Ela é a base do desenvolvimento de software, determinando como um programa deve ser estruturado para alcançar um objetivo específico.
 
-> ### Vamos explorar alguns dos principais conceitos relacionados à lógica de programação:
+ ### Vamos explorar alguns dos principais conceitos relacionados à lógica de programação:
 
 - **Algoritmos:** São sequências finitas de instruções bem definidas para resolver um problema ou realizar uma tarefa. Eles representam o núcleo da lógica de programação;
 
