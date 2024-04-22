@@ -9,8 +9,10 @@ Lógica de programação é o conjunto de princípios, métodos e práticas que 
 
 - **Algoritmos:** São sequências finitas de instruções bem definidas para resolver um problema ou realizar uma tarefa. Eles representam o núcleo da lógica de programação;
 
-- **Fluxo de Controle:** Refere-se à ordem em que as instruções do programa são executadas. Existem três principais estruturas de controle:
-Sequência: As instruções são executadas em ordem linear;
+- **Fluxo de Controle:** Refere-se à ordem em que as instruções do programa são executadas.
+Existem três principais estruturas de controle:
+
+- **Sequência:** As instruções são executadas em ordem linear;
 
 - **Decisão:** Usando estruturas como *__if-else__*, o programa toma decisões com base em condições;
 
