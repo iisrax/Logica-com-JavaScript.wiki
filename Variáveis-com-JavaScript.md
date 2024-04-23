@@ -45,3 +45,11 @@ Os objetos em JavaScript são estruturas de dados complexas que podem conter pro
   console.log("Olá, mundo!");
 };
 `
+
+------------
+
+> Arquivos práticos sobre o conteúdo podem ser acessados rapidamente aqui:
+
+- ###### [Primitivos](https://github.com/iisrax/Logica-com-JavaScript/tree/main/Primitivos)
+
+- ###### [Objetos](https://github.com/iisrax/Logica-com-JavaScript/tree/main/Objetos)
